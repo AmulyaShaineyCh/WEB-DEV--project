@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AS Healthcare Center</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f8fa;
+            color: #244357;
+        }
+
+        header {
+            background: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            color: #078c88;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #244357;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #0ba99c;
+        }
+
+        .banner {
+            background: linear-gradient(to right, #d8f5ef, #dceeff);
+            padding: 60px 30px;
+            text-align: center;
+        }
+
+        .banner h1 {
+            font-size: 40px;
+            color: #087f8c;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            margin-bottom: 20px;
+        }
+
+        .banner img {
+            width: 200px;
+            margin: 20px;
+            border-radius: 15px;
+        }
+
+        .button {
+            background: #078c88;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 25px;
+            display: inline-block;
+        }
+
+        .button:hover {
+            background: #065f60;
+        }
+
+        .section {
+            padding: 50px 8%;
+        }
+
+        .section h2 {
+            text-align: center;
+            color: #087f8c;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid #dce9ed;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            color: #078c88;
+            margin-bottom: 12px;
+        }
+
+        .about {
+            background: #e0f5f3;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .about p {
+            margin: 15px 0;
+        }
+
+        .tips {
+            background: #164e63;
+            color: white;
+        }
+
+        .tips h2 {
+            color: white;
+        }
+
+        .tips .card {
+            color: #244357;
+        }
+
+        .contact {
+            background: #e4f5f7;
+        }
+
+        form {
+            background: white;
+            max-width: 600px;
+            margin: auto;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-top: 8px;
+            border: 1px solid #cbdfe5;
+            border-radius: 8px;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 20px;
+            background: #078c88;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #065f60;
+        }
+
+        footer {
+            background: #164e63;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .banner h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Website Navigation -->
+    <header>
+        <div class="logo">AS Healthcare Center</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#tips">Health Tips</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Banner -->
+    <section class="banner" id="home">
+        <h1>Your Health, Our Priority</h1>
+
+        <p>
+            Learn about health, wellness and healthy lifestyle habits.
+        </p>
+
+        <br>
+
+        <a href="#services" class="button">Explore Services</a>
+    </section>
+
+    <!-- Healthcare Services -->
+    <section class="section" id="services">
+        <h2>Our Services</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>General Healthcare</h3>
+                <p>Information about checkups and preventive care.</p>
+            </div>
+
+            <div class="card">
+                <h3>Heart Health</h3>
+                <p>Learn about heart health and healthy habits.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mental Wellness</h3>
+                <p>Understand relaxation and stress management.</p>
+            </div>
+
+            <div class="card">
+                <h3>Nutrition</h3>
+                <p>Learn about balanced meals and healthy food.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fitness</h3>
+                <p>Understand exercise and physical activity.</p>
+            </div>
+
+            <div class="card">
+                <h3>Health Awareness</h3>
+                <p>Learn about hygiene and disease prevention.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Website -->
+    <section class="about" id="about">
+        <h2>About AS Healthcare Center</h2>
+
+        <p>
+            AS Healthcare Center is a website that provides simple
+            information about health and wellness.
+        </p>
+
+        <p>
+            It helps people understand healthy habits,
+            medical information and healthcare awareness.
+        </p>
+    </section>
+
+    <!-- Health Topics -->
+    <section class="section">
+        <h2>Health Topics</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Human Biology</h3>
+                <p>Learn about organs and body systems.</p>
+            </div>
+
+            <div class="card">
+                <h3>Medical Science</h3>
+                <p>Explore medical research and technology.</p>
+            </div>
+
+            <div class="card">
+                <h3>Medicines</h3>
+                <p>Understand medicine safety and awareness.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Healthy Lifestyle -->
+    <section class="section tips" id="tips">
+        <h2>Healthy Lifestyle Tips</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Drink Water</h3>
+                <p>Drink water regularly.</p>
+            </div>
+
+            <div class="card">
+                <h3>Eat Healthy</h3>
+                <p>Include nutritious foods in meals.</p>
+            </div>
+
+            <div class="card">
+                <h3>Sleep Well</h3>
+                <p>Maintain a regular sleep routine.</p>
+            </div>
+
+            <div class="card">
+                <h3>Stay Active</h3>
+                <p>Include physical activity daily.</p>
+            </div>
+
+            <div class="card">
+                <h3>Manage Stress</h3>
+                <p>Take breaks and relax.</p>
+            </div>
+
+            <div class="card">
+                <h3>Regular Checkups</h3>
+                <p>Visit healthcare professionals when needed.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="section contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter phone number">
+
+            <label>Select Topic</label>
+            <select>
+                <option>General Healthcare</option>
+                <option>Heart Health</option>
+                <option>Nutrition</option>
+                <option>Fitness</option>
+            </select>
+
+            <label>Message</label>
+            <textarea rows="4" placeholder="Write your message"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Website Footer -->
+    <footer>
+        <p>AS Healthcare Center | Health Awareness Website</p>
+        <p>Learn, Understand and Stay Healthy</p>
+    </footer>
+
+</body>
+</html>
